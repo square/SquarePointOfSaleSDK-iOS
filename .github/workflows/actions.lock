@@ -3,9 +3,11 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/xcodebuild.yml':
+    '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v2.8.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
+    '.github/workflows/xcodebuild.yml':
+        - 'actions/checkout@v2.8.0'
         - 'maxim-lobanov/setup-xcode@v1.7.0'
 dependencies:
     'actions/checkout@v2.8.0':
